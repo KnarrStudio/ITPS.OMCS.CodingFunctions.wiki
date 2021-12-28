@@ -1,4 +1,5 @@
-#This information can be generated from the main script:
+This information can be generated from the main script:
+```PowerShell
 $AttachedFile   = 'C:\temp\menu.csv'
 $EmailMessage   = ' "EmailMessageBody" must be a string that specifies the content of the email message.'
 # $EmailMessage  = $EmailMessage + $MessageString 
@@ -38,3 +39,4 @@ END OF TIMESTAMP
     The "SplatSendEmail" is only to ease the "loading" of the parameters 
     by moving the customization to the top of the script.
 #>
+```
